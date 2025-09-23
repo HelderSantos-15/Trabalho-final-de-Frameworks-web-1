@@ -3,27 +3,33 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 
+
+
 import { createBrowserRouter, RouterProvider, Route }  from 'react-router-dom'
 
 //páginas
 import Home from './routes/Home.jsx';
 import NewPost from './routes/NewPost.jsx'  
+import PokemonDetails from "./routes/PokemonDetails.jsx";
+import PostDetails from "./routes/PostDetails.jsx";
+
+
 
 const router = createBrowserRouter([
   {
     element: <App />,
     children: [
-      {
-        path: "/",
-        element: <Home />,
-      },
-      {
-        path:"/new", 
-        element: <NewPost />,
-      },
+      { path: "/", element: <Home /> },
+      { path: "/new", element: <NewPost /> },
+      { path: "/pokemon/:id", element: <PokemonDetails /> },
+      { path: "/post/:id", element: <PostDetails /> },
     ],
   },
 ]);
+
+
+
+
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

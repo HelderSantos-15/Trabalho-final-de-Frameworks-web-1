@@ -1,0 +1,19 @@
+.pokemon-details {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.pokemon-details img {
+  width: 150px;
+  height: 150px;
+}
+
+.pokemon-details ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pokemon-details li {
+  margin: 5px 0;
+  font-weight: bold;
+}
